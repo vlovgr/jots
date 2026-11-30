@@ -4,7 +4,7 @@
   <head>
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="generator" content="Typelevel Laika + Helium Theme" />
   <title>Cryptography · Jots</title>
   
@@ -210,7 +210,7 @@
         </div>
         <p>The generated signature is represented with <a class="api" href="../api/jots/crypto/Signature.html">Signature</a> and is usually represented in hexadecimal encoding, which is the default for <code>Signature</code>. When the output is used as a signature for tokens, it&#39;s represented using <code>Base64UrlNoPad</code> encoding using <code>JwtSignature.fromSignature</code> in the core module.</p>
         <pre class="keep-together pdf epub"><code class="nohighlight"><span class="identifier">signature</span><span>.</span><span class="identifier">unsafeRunSync</span><span>()
-</span><span class="comment">// res1: Signature = Signature(a6fe16b7ac66097919d77b8acb829183f415e52938cac625e36e9d4e0fb0d917869e4a0a0980be75e30360a20f8d3975783054189b3261954a037c62c84de728)</span></code></pre>
+</span><span class="comment">// res1: Signature = Signature(3c01f6bc73e705c745f76e6a604600e021931023772cb50824a0db2c26a9444396b9566acd974b60d772554e62503075a53ee3ff5946092b67a1906c58587eb4)</span></code></pre>
         
         <h3 id="verification-with-public-key" class="section"><a class="anchor-link left" href="#verification-with-public-key"><i class="icofont-laika link">&#xef71;</i></a>Verification with Public Key</h3>
         <p>The <code>Crypto#verify</code> function implements asymmetric verification using a public key. This means we have to provide an <code>AsymmetricAlgorithm</code> and matching <a class="api" href="../api/jots/crypto/PublicKey.html">PublicKey</a> in addition to a <code>ByteVector</code> message and signature. Note the public key needs to match the algorithm, or an exception will be raised at runtime. Following is an example which matches the <code>ES256</code> algorithm for tokens (ECDSA using P-256 and SHA-256).</p>
