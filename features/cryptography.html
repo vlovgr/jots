@@ -74,7 +74,7 @@
 
   <div class="row links">
     
-    <a class="icon-link svg-link" href="../api/jots.html"><span class="api" title="API Documentation"><svg class="svg-icon" width="100%" height="100%" viewBox="-2.234 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <a class="icon-link svg-link" href="../api/jots.html"><span class="scaladoc" title="Scaladoc"><svg class="svg-icon" width="100%" height="100%" viewBox="-2.234 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
   <!--
     Scaladoc logo from Scala 3 (https://github.com/scala/scala3)
     Copyright 2012-2026 EPFL
@@ -141,7 +141,7 @@
 
   <div class="row">
     
-    <a class="icon-link svg-link" href="../api/jots.html"><span class="api" title="API Documentation"><svg class="svg-icon" width="100%" height="100%" viewBox="-2.234 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <a class="icon-link svg-link" href="../api/jots.html"><span class="scaladoc" title="Scaladoc"><svg class="svg-icon" width="100%" height="100%" viewBox="-2.234 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
   <!--
     Scaladoc logo from Scala 3 (https://github.com/scala/scala3)
     Copyright 2012-2026 EPFL
@@ -287,7 +287,7 @@
         </div>
         <p>The generated signature is represented with <a class="api" href="../api/jots/crypto/Signature.html">Signature</a> and is usually represented in hexadecimal encoding, which is the default for <code>Signature</code>. When the output is used as a signature for tokens, it&#39;s represented using <code>Base64UrlNoPad</code> encoding using <code>JwtSignature.fromSignature</code> in the core module.</p>
         <pre class="keep-together pdf epub"><code class="nohighlight"><span class="identifier">signature</span><span>.</span><span class="identifier">unsafeRunSync</span><span>()
-</span><span class="comment">// res1: Signature = Signature(cc0cc6561e077956114b8a608c3c981fbb9b88ab8f82aec3b7cedcc333a2a34d97c0e1c61a5c0865bb6b4c109da5189b9eea7bb44a5d4a6327ceeec726cec7e0)</span></code></pre>
+</span><span class="comment">// res1: Signature = Signature(6659a507b81f6eccb0e4841ae4f1b103e3b56d26fdcb10f58b583a7062fb91702d337b50e77ec3e71a3aea46595eaf322adcac5c8410ee809841144942c10d14)</span></code></pre>
         
         <h3 id="verification-with-public-key" class="section"><a class="anchor-link left" href="#verification-with-public-key"><i class="icofont-laika link">&#xef71;</i></a>Verification with Public Key</h3>
         <p>The <code>Crypto#verify</code> function implements asymmetric verification using a public key. This means we have to provide an <code>AsymmetricAlgorithm</code> and matching <a class="api" href="../api/jots/crypto/PublicKey.html">PublicKey</a> in addition to a <code>ByteVector</code> message and signature. Note the public key needs to match the algorithm, or an exception will be raised at runtime. Following is an example which matches the <code>ES256</code> algorithm for tokens (ECDSA using P-256 and SHA-256).</p>
