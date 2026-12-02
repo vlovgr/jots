@@ -299,7 +299,8 @@ lazy val docs = project
                 TextLink.internal(Root / "features" / "signing.md", "Features"),
                 TextLink.internal(Root / "integrations" / "http4s.md", "Integrations")
               )
-            )
+            ),
+            projectLinks = Seq(TextLink.external(s"$gitHubUrl/releases", "Releases"))
           )
           .site
           .footer()
