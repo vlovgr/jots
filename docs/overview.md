@@ -114,7 +114,7 @@ The compatibility guarantee is according to the [Early SemVer](https://www.scala
 
 ## Signatures
 
-Stable release artifacts are signed with the [`0DF8 8F31 EB37 24D8`](https://keys.openpgp.org/search?q=0DF88F31EB3724D8A7183458981986BC3219D379) key.
+Stable release artifacts are signed with the [`9819 86BC 3219 D379`](https://keys.openpgp.org/search?q=0DF88F31EB3724D8A7183458981986BC3219D379) key.
 
 ## Snapshots
 
