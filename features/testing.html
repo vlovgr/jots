@@ -225,19 +225,19 @@
 
 </span><span class="comment">// Generate an arbitrary token prior to signing
 </span><span class="identifier">arbitrary</span><span>[</span><span class="type-name">JwtBuilder</span><span>].</span><span class="identifier">sample</span><span>
-</span><span class="comment">// res0: Option[JwtBuilder] = Some(JwtBuilder(JwtHeader(alg -&gt; &quot;Ed25519&quot;,cty -&gt; &quot;뙺轉潒䈶綌궓烾麕ὃ驎ꓦℏ뵍∝묋砝發畜뉄蘊螷좶峊ﾐزླྀ褞럎䪻碉㵫㼸幬좟ꪰ㗓Პ&quot;,kid -&gt; &quot;埾셐㎊륤㴃쀬⛘㉺ⳳᏉ湸┬髎⢶脋衅궧ﾶᬗ⧾覭〮೔ꝫ쥹⮿䥔☲ⶅ凩㱩逯噪鹎क㬅轀띱盏Ⴋ土쯵㊏斢ཟጧ뿬￁뿈杕㓿較烞勍笋쳅ⅆ損吔㖂丙덎㱲봓䳵蘜釷喐㲿ⸯ陸蔦膾劈ႏ韴䡰讂&quot;,typ -&gt; &quot;脹쏔䓦樌넇丨鸈찃鎩꫄経낕둾廇ꔤꑝꭘ냢뀠᧯˭㻴딃韉뻆筱覅㙦嫤疟㋳摎⊋&quot;),JwtClaims(iss,sub,aud,exp,nbf)))
+</span><span class="comment">// res0: Option[JwtBuilder] = Some(JwtBuilder(JwtHeader(alg -&gt; &quot;HS256&quot;,cty -&gt; &quot;Ꭲ䇒멓湊闣锿璹賦飍웗ﷆ壕ᷟ嚰襉ゃꟊ悚怹뾚&quot;,kid -&gt; &quot;☳癫陋耚떥穉&quot;,typ -&gt; &quot;JWT&quot;),JwtClaims(iss,sub,exp,nbf,iat)))
 </span><span>
 </span><span class="comment">// Generate an arbitary token with valid signature
 </span><span class="identifier">arbitrary</span><span>[</span><span class="type-name">SignedJwt</span><span>].</span><span class="identifier">sample</span><span>
-</span><span class="comment">// res1: Option[SignedJwt] = Some(SignedJwt(SignedJwtHeader(alg -&gt; &quot;Ed25519&quot;,cty -&gt; &quot;ឥꕹL쒤暑᧊]쾥尹魡猪ꔰ麖眑褆鸮豧辿傅錛櫳섨糃Ჶ捃뺎尤שּׂ홓綜ꩦ㹆柷識쥉䭪ܬᨋ鼐脛踰銫ॲ꠾&quot;,kid -&gt; &quot;븗෇㵜갨愳䅊㔰苫캛৒ꄄ㵨覱簈穮⫪곴줄㾡쀷ṟ瞖ꀨꔈ༚铠䝄퓳&quot;,typ -&gt; &quot;JWT&quot;),SignedJwtClaims(sub,aud,exp,nbf,iat,jti)))
+</span><span class="comment">// res1: Option[SignedJwt] = Some(SignedJwt(SignedJwtHeader(alg -&gt; &quot;HS384&quot;,cty -&gt; &quot;ꃽᨷ슚됚䰓玎叧䂄愉籣霽兿꫘㉩첑㼄㈂縼5䳶쯗ꁉ풩芟䈻묾㦓箂Ꞡ꓉㷠呌逈콽暥Ԍ堷⺏傱岃㬖躃鏴쿙清ꩋ鸦䢴鹌乽⹜죍ꘚꄯ￯밙&quot;,kid -&gt; &quot;垀Ꮝᤦꅆ섨婢ﳺᕻ㐁笡嚟Ž쳷ᶦ⮘Ẃ⧷뢅猒ณ矬룾䌫⿩煄胏銜٦⮶쐺祫躇祢弋筺耗ꁘᦛ欫᪝━ᜤ볐︂ࡧⲠ蒒紽쥔漑Ḕ뜧쳂좸ᙟ믌攫ᑂɎ㎏ឯ惎ﾻ棛ାⶑ&quot;,typ -&gt; &quot;풲呥靂劧ﲀᰣᤖ摹荧ᦙ횴ᝰ၂젫慺ݪ닐ᓾ홮讹鄑蠻撣䡡鴫煘ʧ賷灟雒᭄붧휋㻋꼑٠⠭둆킢缋篳䟆⠕﭅ⴉ퍓䀹秲惔쭞✶&quot;),SignedJwtClaims(iss,sub,aud,exp,nbf,iat,jti)))
 </span><span>
 </span><span class="comment">// Generate an arbitrary token with a verified signature
 </span><span class="identifier">arbitrary</span><span>[</span><span class="type-name">VerifiedJwt</span><span>].</span><span class="identifier">sample</span><span>
-</span><span class="comment">// res2: Option[VerifiedJwt] = Some(VerifiedJwt(SignedJwtHeader(alg -&gt; &quot;Ed448&quot;,cty -&gt; &quot;蠷뼁帽超밧喋ⴼф徊ꃴ簭鵢恉䤛湷롨⥵鍣핯㏏ܱ냝໸䌱ﱡ톈꒣嚻쑋倘鉉莟⒴担ͪ黹㑑릘㺫왞뎬䩛씛葬䳬讎鮝ᬳﵡ拠Э砓≽ꎘ㻨䨫㌟ꟹ⑅랇歡싫殽篁휤չ돹晠ﷹዘᗷ犬纙흓퍂ꚩ&quot;,kid -&gt; &quot;隚鳰䧐足鲔&quot;,typ -&gt; &quot;␥Υｬ葩廪惄ࡲ⵾틑揪꒨莨ꕄ榒쐖㜮㩆ꕘ䐤嗂㞅쉶舴剽麬짢棣떢ޔ䋡瘔煇毊嚝灂吶◅䵿ଢ଼⿪Ԥ鹫ᒋ쓓ࢽ调ᰅ偁ꂑ焹⛩贈䔙龉邭ᇷұ≴ꓹ쉀ꀇꆹ뽟蟜౞ꌝ䗡屩㨷⓫욎這ᏽㅥ鉪溼&quot;),SignedJwtClaims(iss,sub,aud,exp,nbf,iat,jti)))
+</span><span class="comment">// res2: Option[VerifiedJwt] = Some(VerifiedJwt(SignedJwtHeader(cty -&gt; &quot;껦ゥ쫠삆儴ᵱ牪䴮ƃᓦ頧⾅ཊ鲌⥸뀧퀛䗟凹쬥膱◔귺䈅밄４슗搆&quot;,kid -&gt; &quot;઻證碟癋ၟ駌죃༬욺㫉㘟᠘먤鞆趕ꆜ喜લ㣨鲗䪩洟ϙ폜썍录⇡祔뀥쒙갘볂⩲㘱剞杖ও⩆龢㷸㬃炮踲諿旴胺꡿ᆟ绁㖭ৠ₸Ꙧ牐寅阖쓄㹸㦍耆萙ꄺ炮췃䕛燌秂덻駧觗ႃᯍℴ중颸詡䛞槥䍻빤&quot;,typ -&gt; &quot;JWT&quot;,alg -&gt; &quot;ES256&quot;),SignedJwtClaims(iss,sub,aud,exp,nbf,iat,jti)))
 </span><span>
 </span><span class="comment">// Generate an arbitary signing instance using ECDSA
 </span><span class="identifier">ecdsaJwtSigningGen</span><span>[</span><span class="type-name">IO</span><span>].</span><span class="identifier">sample</span><span>
-</span><span class="comment">// res3: Option[JwtSigning[[A &gt;: Nothing &lt;: Any] =&gt; IO[A]]] = Some(jots.JwtSigning$$anon$2@439b18b9)
+</span><span class="comment">// res3: Option[JwtSigning[[A &gt;: Nothing &lt;: Any] =&gt; IO[A]]] = Some(jots.JwtSigning$$anon$2@17923ae7)
 </span><span>
 </span><span class="comment">// Generate a matching RSA private and public key
 </span><span class="identifier">rsaKeyPairGen</span><span>.</span><span class="identifier">sample</span><span>

@@ -267,7 +267,7 @@
         </div>
         <p>The generated signature is represented with <a class="api" href="../api/jots/crypto/Signature.html">Signature</a> and is usually represented in hexadecimal encoding, which is the default for <code>Signature</code>. When the output is used as a signature for tokens, it&#39;s represented using <code>Base64UrlNoPad</code> encoding using <code>JwtSignature.fromSignature</code> in the core module.</p>
         <pre class="keep-together pdf epub"><code class="nohighlight"><span class="identifier">signature</span><span>.</span><span class="identifier">unsafeRunSync</span><span>()
-</span><span class="comment">// res1: Signature = Signature(2da8b7132c21f5ad989e246669b691dd38165825ca4c210e311738c41a7d977c7e69d26c7d02c2ab4c52c1c95871acaf645f48b6550279c4b04dfa8f92cac2c9)</span></code></pre>
+</span><span class="comment">// res1: Signature = Signature(2df1c3bc312a33758d88465c81f80f327680d304b31da7174f19706cff55d3d50c9b5a8ab887f2fbb1c8c8385e081dac405582e19b8edfaede1f9ba51767e6cc)</span></code></pre>
         
         <h3 id="verification-with-public-key" class="section"><a class="anchor-link left" href="#verification-with-public-key"><i class="icofont-laika link">&#xef71;</i></a>Verification with Public Key</h3>
         <p>The <code>Crypto#verify</code> function implements asymmetric verification using a public key. This means we have to provide an <code>AsymmetricAlgorithm</code> and matching <a class="api" href="../api/jots/crypto/PublicKey.html">PublicKey</a> in addition to a <code>ByteVector</code> message and signature. Note the public key needs to match the algorithm, or an exception will be raised at runtime. Following is an example which matches the <code>ES256</code> algorithm for tokens (ECDSA using P-256 and SHA-256).</p>
