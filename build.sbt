@@ -1,5 +1,5 @@
 val caseInsensitiveVersion = "1.5.0"
-val catsEffectVersion = "3.7.1"
+val catsEffectVersion = "3.7.2"
 val catsVersion = "2.13.0"
 val circeVersion = "0.14.17"
 val fs2Version = "3.16.0"
